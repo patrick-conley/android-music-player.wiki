@@ -6,7 +6,8 @@
     - allows a track to have non-standard tags (eg., "CONDUCTOR")
     - library is automatically updated periodically
 - music can be filtered by tag (eg: display all COMPOSERs with GENRE=foo)
-    - Example: [[/images/Feature-ideas/filters-example.png|alt=example of filters in Quod Libet]]
+    - Example
+      [[/images/Feature-ideas/filters-example.png|alt=example of filters in Quod Libet]]
     - filters are persistent
     - filters can be skipped
     - tags available to filter against can be a pre-populated list, but allows
@@ -18,7 +19,8 @@
       libraries
 - info displayed about the playing track can be customized according to any
   tags
-    - Example: ![example of custom display text in Quod Libet](images/Feature-ideas/display-example.png)
+    - Example:  
+      [[/images/Feature-ideas/display-example.png|alt=example of custom display text in Quod Libet]]
     - display for next/previous track can be customized
     - display for tracks in queue & playlists(?) can be customized
     - album artwork can be displayed if available
