@@ -6,7 +6,7 @@
     - allows a track to have non-standard tags (eg., "CONDUCTOR")
     - library is automatically updated periodically
 - music can be filtered by tag (eg: display all COMPOSERs with GENRE=foo)
-    - Example: ![example of filters in Quod Libet](images/Feature-ideas/filters-example.png)
+    - Example: [[/images/Feature-ideas/filters-example.png|alt=example of filters in Quod Libet]]
     - filters are persistent
     - filters can be skipped
     - tags available to filter against can be a pre-populated list, but allows
