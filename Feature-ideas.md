@@ -1,6 +1,3 @@
-Features
-========
-
 - plays music (Vorbis, MP3, & MP4, at least)
 - scans user's music folder for tracks
 - allows multiple music folders
@@ -9,7 +6,7 @@ Features
     - allows a track to have non-standard tags (eg., "CONDUCTOR")
     - library is automatically updated periodically
 - music can be filtered by tag (eg: display all COMPOSERs with GENRE=foo)
-    - Example: ![example of filters in Quod Libet](filters-example.png)
+    - Example: ![example of filters in Quod Libet](images/Feature-ideas/filters-example.png)
     - filters are persistent
     - filters can be skipped
     - tags available to filter against can be a pre-populated list, but allows
@@ -21,7 +18,7 @@ Features
       libraries
 - info displayed about the playing track can be customized according to any
   tags
-    - Example: ![example of custom display text in Quod Libet](display-example.png)
+    - Example: ![example of custom display text in Quod Libet](images/Feature-ideas/display-example.png)
     - display for next/previous track can be customized
     - display for tracks in queue & playlists(?) can be customized
     - album artwork can be displayed if available
