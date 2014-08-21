@@ -66,4 +66,4 @@ indexed on everything but genre.
 Amarok and Exaile
 -----------------
 
-Too many steps. Amarok uses mySQL; Exaile uses BDB.
+IT was too much work to read their libraries. Amarok uses mySQL; Exaile uses BDB.
