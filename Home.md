@@ -1,3 +1,4 @@
 Internal and public documentation for my Android music player.
 
-[[Technical documents|Technical documentation]]
+[[Public documentation]]  
+[[Technical documentation]]
