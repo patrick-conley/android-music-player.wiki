@@ -1,2 +1,2 @@
-[[Public documentation]]
+[[Public documentation]]  
 [[Technical documentation]]
