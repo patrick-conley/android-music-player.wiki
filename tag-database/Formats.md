@@ -13,7 +13,8 @@
 - frame contents may be encoded in ISO-8859-1 or Unicode. Occasionally
   Shift-JIS, but ignore that…
 - In v2.4, a text frame may have multiple, null-separated values (a 'null' value
-  is encoding-dependent: \0 in ISO-8859-1; \0\0 in Unicodes).
+  is encoding-dependent: \0 in ISO-8859-1; \0\0 in Unicodes); in v2.3, some
+  fields may have multiple values separated by a '/'.
 - refer to the documentation, especially [ID3v2.4 Native
   Frames](http://id3.org/id3v2.4.0-frames) for details on what each frame ID
   means. Be sure to include deprecated/replaced frames from
