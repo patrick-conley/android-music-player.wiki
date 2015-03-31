@@ -1,1 +1,2 @@
-[[Library storage format|Library formats: DB Schema]]
+[[Library database format|Library formats: DB Schema]]  
+[[Sample library]]
