@@ -1,3 +1,12 @@
+# Requirements/design
+
+## Library
+
+[[Requirements|Library requirements]]
+[[Design|Library design]]
+
+# Other
+
 [[Android Studio setup]]
 
 ---
