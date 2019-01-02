@@ -1,4 +1,4 @@
-VAMP is set up for Android Studio. Setup is straightforward:
+AMP is set up for Android Studio. Setup is straightforward:
 
 - Make the file "local.properties" in the project root with the path to the Android SDK:
 
