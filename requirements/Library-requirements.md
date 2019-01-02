@@ -1,20 +1,60 @@
-# Library configuration
+# Active requirements
+
+## Library configuration
 
 1.  The structure of the library is configurable
-2.  A library's configuration consists of "configuration nodes"
+    * in AMP-322
+2.  A library's configuration consists of "library nodes"
+    * in AMP-322
 3.  A node must have a name
-4.  A node must have a condition under which a track's tags can match it
+    * in AMP-322
+4.  A node must have a condition under which tags can match it
+    * in AMP-322
 5.  A node's match condition is not case-sensitive
+    * in AMP-322
 6.  A node may have children
-    * The children of a node are configuration nodes
+    * The children of a node are library nodes
+    * in AMP-322
 7.  The library should by default have nodes for the traditional tags artist
     -> album -> title
+    * in AMP-322
 
-## Node types
+### Node types
 
 8.  A node can match according to a tag's key
     * eg, if the configuration has a condition "key = artist" and the track
       has a tag "artist = The Beatles", then that tag matches
+    * in AMP-322
+
+## Library contents
+
+1.  A library item must have a name
+    * in AMP-322
+2.  An item usually has children
+    * in AMP-322
+3.  The children of an item are library items
+    * in AMP-322
+4.  If a item has children, then it must have a link to a tag
+    * in AMP-322
+5.  If a item has no children, then it must have a link to a track
+    * it is called a "track node"
+    * in AMP-322
+6.  An item with children must have a name
+    * in AMP-322
+
+### Library generation
+
+7.  A track is added to the library if it has tags that match all of any path
+    through the tree of library nodes.
+8.  When a track is added to the library, library items are created for each of
+    its tags that don't have an appropriate item.
+
+# Planned requirements
+
+## Library configuration
+
+### Node types
+
 9.  A node can match the first tag matching an ordered list of keys
     * eg, if the configuration has a condition "key = [albumartist, artist]"
       and the track has a tag "albumartist = The Beatles", then that tag
@@ -27,39 +67,24 @@
     * eg, a condition "key = genre; value != [pop, rock]" matches a tag "genre
       = Dance" but not a tag "genre = Rock"
 
-# Library contents
+## Library presentation
 
-1.  A library node must have a name
-2.  A node usually has children
-3.  The children of a node are library nodes
-4.  If a node has no children, then it must have a link to a track
-    * it is called a "track node"
-5.  If a node has children, then it usually has a link to a tag
-6.  A node with children must have a title
-7.  A configuration node can be attached to a library node
-
-## Library generation
-
-8.  A new library node is created out of a track/tags if a tag matches all the
-    configuration nodes attached the current library node and its ancestors
-
-# Library presentation
-
-1.  The library activity MUST show a "library node"
-    * the node being shown is called the "current" node
-2.  The names of the children of the current node are displayed in a list in
+1.  The library activity MUST show a "library item"
+    * the item being shown is called the "current" item
+    * the current item is implicitly a tag item, per Navigation.10
+2.  The names of the children of the current item are displayed in a list in
     the activity
-3.  The title of the current node is the title of the activity
+3.  The title of the current item is the title of the activity
 
-## Playing
+### Playing
 
-6.  A node must have a button to "play" it
-7.  Playing a track node must play only its track
-8.  Playing a node with children is playing all the track nodes in its
+4.  The current item must have a button to "play" it
+6.  Playing a track item must play only its track
+7.  Playing a item with children is playing all the track items in its
     descendants
 
-## Navigation
+### Navigation
 
-9.  The children of the current node must be selectable
-10. Selecting a track node is playing it
-11. Selecting a node with children IS making it the current node
+9.  The children of the current item must be selectable
+10. Selecting a track item is playing it
+11. Selecting a item with children is making it the current item
