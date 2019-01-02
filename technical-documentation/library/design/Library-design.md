@@ -38,7 +38,7 @@ Library design
     These contents might be displayed differently if the ContentType of the
     result from 3. is "Track"
 
-###Performance concerns
+### Performance concerns
 
 The existing design has a fair number of foreign keys (one column of one table *isn't* a key of some kind), and a correspondingly high number of table joins. These joins will probably perform better than in the old implementation that only used the metadata tables, but...
 
