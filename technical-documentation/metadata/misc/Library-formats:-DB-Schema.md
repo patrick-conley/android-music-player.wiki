@@ -1,6 +1,6 @@
 Proposed schema. 
 
-[[Tag-DB-Schema.png]]
+[[/technical-documentation/metadata/misc/images/Tag-DB-Schema.png]]
 
 ---
 
