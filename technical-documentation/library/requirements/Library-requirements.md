@@ -2,8 +2,9 @@
 
 ## Scenario: Navigating a "classic" library
 
-1.  Given a large library  
-    When I open the app  
+Given a large library
+
+1.  When I open the app  
     Then I see the title "Library"  
     And I see a list of artists  
     And the list of artists can be scrolled
@@ -81,8 +82,6 @@
     through the tree of library nodes.
 8.  When a track is added to the library, library items are created for each of
     its tags that don't have an appropriate item.
-
-@Patrick - I don't have anything in here about what's displayed in the library's list for a track item - and in my design diagrams I have a foreign key to Track - that's not going to work!
 
 # Planned requirements
 
